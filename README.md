@@ -1,7 +1,7 @@
-# 🛒 E-Commerce Website
+# 🛍️ Blink Commerce
 
 ## Project Overview
-This is a web-based E-Commerce Website developed to provide users with an online shopping experience. Users can register, log in, browse products, add products to their cart, place orders and manage their wishlist.
+Blink Commerce is a web-based online shopping platform developed to provide users with a simple and convenient shopping experience. Users can register, log in, browse products, add products to their cart, place orders and manage their wishlist.
 
 ## Technologies Used
 - Frontend: HTML, CSS, JavaScript
@@ -31,7 +31,7 @@ This is a web-based E-Commerce Website developed to provide users with an online
 3. Start Apache and MySQL.
 4. Create and import the required MySQL database.
 5. Configure your local database connection.
-6. Open `http://localhost/E-Commerce/` in your browser.
+6. Open `http://localhost/Blink-Commerce/` in your browser.
 
 ## Project Purpose
 This project was developed to understand web development, PHP programming, MySQL database connectivity and e-commerce application functionality.
